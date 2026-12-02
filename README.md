@@ -12,6 +12,12 @@ Three principal components retained **89.5%** of the variance in seven standardi
 | PC2 | 34.7% |
 | PC3 | 17.6% |
 
+## Results chart
+
+![Variance retained by principal component](charts/verified-summary.svg)
+
+The three components together retained 89.5% of the standardized variance.
+
 ## How I verified it
 
 I recomputed the result from the checked-in market data using StandardScaler, three-component PCA, and K-means with four clusters, ten initializations, and seed 0. The [original notebook](Starter_Code/crypto_investments.ipynb) contains elbow plots and cluster visualizations. The verified comparison uses a fixed configuration and this historical sample.
